@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mac_window_bg">#F5F5F5</color>
+    <color name="mac_window_header">#EFEFEF</color>
+    <color name="mac_dock_bg">#80FFFFFF</color> <color name="traffic_red">#FF5F57</color>
+    <color name="traffic_yellow">#FFBD2E</color>
+    <color name="traffic_green">#28C940</color>
+    <color name="selection_blue">#B3D7FF</color>
+</resources>

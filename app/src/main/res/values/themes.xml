@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MacOS_Emu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mac_dock_bg</item>
+    </style>
+    <style name="Theme.MacOS_Emu" parent="Base.Theme.MacOS_Emu" />
+    <style name="Theme.MacOS_Emu.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
