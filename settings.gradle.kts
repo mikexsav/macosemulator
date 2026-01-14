@@ -19,5 +19,7 @@ dependencyResolutionManagement {
     }
 }
 
+//Pashalka
+
 rootProject.name = "macosparodya"
 include(":app")
